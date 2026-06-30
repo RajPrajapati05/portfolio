@@ -253,7 +253,7 @@ document.addEventListener('DOMContentLoaded', () => {
       items: [
         { name: 'Java', icon: 'fa-brands fa-java', level: 85 },
         { name: 'Python', icon: 'fa-brands fa-python', level: 88 },
-        { name: 'C++', icon: 'fa-solid fa-c', level: 78 }
+        { name: 'C', icon: 'fa-solid fa-c', level: 78 }
       ]
     },
     {
@@ -308,7 +308,7 @@ document.addEventListener('DOMContentLoaded', () => {
     {
       date: 'June 2026 – Present',
       role: 'Scientific Research Intern',
-      org: 'Technology Business Incubator (TBI), Graphic Era Hill University, Dehradun, India',
+      org: 'Technology Business Incubator (TBI), Graphic Era Hill University, Haldwani',
       points: [
         'Selected for the Summer Internship Program 2026 (Scientific Research Domain) among shortlisted candidates from across the university.',
         'Working on real-world research challenges in AI and Data Science under experienced mentors, strengthening research methodology and problem-solving skills.'
