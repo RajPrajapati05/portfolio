@@ -435,6 +435,16 @@ document.addEventListener('DOMContentLoaded', () => {
       icon: 'fa-solid fa-certificate',
       title: '10+ AWS / ML / AI Certifications',
       desc: 'Earned 10+ certifications and 5+ professional badges in AWS Cloud, Databases, Machine Learning, and AI.'
+    },
+    {
+      icon: 'fa-solid fa-laptop-code',
+      title: 'DSA with Java — Apna College',
+      desc: 'Completed a comprehensive Data Structures & Algorithms course in Java, covering problem-solving, complexity analysis, and core CS fundamentals.'
+    },
+    {
+      icon: 'fa-solid fa-code-branch',
+      title: 'Full Stack Web Development — Apna College',
+      desc: 'Completed Full Stack Web Development certification covering frontend, backend, and database fundamentals for building complete web applications.'
     }
   ];
 
