@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raj Prajapati — Full Stack &amp; AI Systems Developer</title>
+<meta name="description" content="Portfolio of Raj Prajapati — Computer Science professional specializing in backend development, AI systems, and cloud technologies. BCA AI & Data Science, Graphic Era Hill University.">
+<meta name="keywords" content="Raj Prajapati, Full Stack Developer, MERN Stack Developer, AI Developer, Backend Developer, Portfolio">
+<meta name="author" content="Raj Prajapati">
+<meta property="og:title" content="Raj Prajapati — Full Stack & AI Systems Developer">
+<meta property="og:description" content="Results-driven Computer Science professional building scalable, real-world AI-driven solutions.">
+<meta property="og:type" content="website">
+
+<!-- Favicon: RP monogram as inline SVG data URI -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%236C5CE7'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-weight='700' font-size='26' fill='%2300D9A3' text-anchor='middle'%3ERP%3C/text%3E%3C/svg%3E">
+
+<!-- Google Fonts: Space Grotesk (display) + Inter (body) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+
+<!-- Font Awesome for icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ SCROLL PROGRESS BAR ============ -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- ============ NAVBAR ============ -->
+<header class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="#home" class="logo" aria-label="Raj Prajapati — Home">
+      <span class="logo-mark">RP</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#achievements" class="nav-link">Achievements</a>
+      <a href="#resume" class="nav-link">Resume</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark and light mode">
+        <i class="fa-solid fa-moon" id="themeIcon"></i>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile menu overlay -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home" class="mobile-link">Home</a>
+  <a href="#about" class="mobile-link">About</a>
+  <a href="#skills" class="mobile-link">Skills</a>
+  <a href="#experience" class="mobile-link">Experience</a>
+  <a href="#projects" class="mobile-link">Projects</a>
+  <a href="#achievements" class="mobile-link">Achievements</a>
+  <a href="#resume" class="mobile-link">Resume</a>
+  <a href="#contact" class="mobile-link">Contact</a>
+</div>
+
+<main>
+
+  <!-- ============ HERO SECTION ============ -->
+  <section class="hero" id="home">
+    <canvas id="particleCanvas" class="particle-canvas" aria-hidden="true"></canvas>
+    <div class="hero-glow"></div>
+
+    <div class="container hero-grid">
+      <div class="hero-text reveal">
+        <p class="eyebrow">// available for opportunities</p>
+        <h1 class="hero-title">
+          Hi, I'm <span class="text-gradient">Raj Prajapati</span>
+        </h1>
+        <p class="hero-role">
+          <span id="typedText"></span><span class="cursor">|</span>
+        </p>
+        <p class="hero-desc">
+          Results-driven Computer Science professional building scalable AI systems,
+          robust backends, and real-world products — currently a Scientific Research
+          Intern at the Technology Business Incubator, Graphic Era Hill University.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Hire Me</a>
+          <a href="#contact" class="btn btn-ghost">Contact Me</a>
+          <a href="#resume" class="btn btn-ghost">View Resume</a>
+          <a href="assets/resume.pdf" download="Raj_Prajapati_Resume.pdf" class="btn btn-outline">
+            <i class="fa-solid fa-download"></i> Download Resume
+          </a>
+        </div>
+
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="profile-frame">
+          <img src="assets/profile-photo.jpg" alt="Raj Prajapati" class="profile-photo">
+        </div>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ============ ABOUT SECTION ============ -->
+  <section class="section" id="about">
+    <div class="container">
+      <p class="section-eyebrow reveal">01 — About</p>
+      <h2 class="section-title reveal">A bit about my background</h2>
+
+      <div class="about-grid">
+        <div class="about-card glass reveal">
+          <i class="fa-solid fa-bullseye about-icon"></i>
+          <h3>Objective</h3>
+          <p>
+          Results-driven Computer Science professional with hands-on experience 
+          in backend development, AI systems, and cloud technologies.
+           Proven expertise in Java, Python, and JavaScript with strong foundations in data structures, algorithms, and system design, and have a strong problem solving skills.
+          </p>
+        </div>
+
+        <div class="about-card glass reveal">
+          <i class="fa-solid fa-graduation-cap about-icon"></i>
+          <h3>Education</h3>
+          <p class="edu-degree">BCA in Artificial Intelligence and Data Science</p>
+          <p class="edu-school">Graphic Era Hill University, Haldwani</p>
+          <div class="edu-meta">
+            <span><i class="fa-regular fa-calendar"></i> 2024 – 2027</span>
+            <span><i class="fa-solid fa-chart-line"></i> CGPA 9.01 / 10.0</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS SECTION ============ -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <p class="section-eyebrow reveal">02 — Skills</p>
+      <h2 class="section-title reveal">What I work with</h2>
+
+      <div class="skills-grid" id="skillsGrid">
+        <!-- populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE SECTION ============ -->
+  <section class="section" id="experience">
+    <div class="container">
+      <p class="section-eyebrow reveal">03 — Experience</p>
+      <h2 class="section-title reveal">Where I've worked</h2>
+
+      <div class="timeline" id="timeline">
+        <!-- populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS SECTION ============ -->
+  <section class="section section-alt" id="projects">
+    <div class="container">
+      <p class="section-eyebrow reveal">04 — Projects</p>
+      <h2 class="section-title reveal">Things I've built</h2>
+
+      <div class="project-controls reveal">
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="projectSearch" placeholder="Search projects by title…">
+        </div>
+        <div class="tag-filters" id="tagFilters">
+          <!-- populated by JS -->
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+        <!-- populated by JS -->
+      </div>
+      <p class="no-results" id="noResults" hidden>No projects match your search.</p>
+    </div>
+  </section>
+
+  <!-- ============ ACHIEVEMENTS SECTION ============ -->
+  <section class="section" id="achievements">
+    <div class="container">
+      <p class="section-eyebrow reveal">05 — Achievements</p>
+      <h2 class="section-title reveal">Recognition &amp; milestones</h2>
+
+      <div class="achievements-grid" id="achievementsGrid">
+        <!-- populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RESUME SECTION ============ -->
+  <section class="section section-alt" id="resume">
+    <div class="container resume-container">
+      <p class="section-eyebrow reveal">06 — Resume</p>
+      <h2 class="section-title reveal">My resume</h2>
+      <p class="resume-desc reveal">
+        Take a look at my full resume, or grab a copy to keep for later.
+      </p>
+      <div class="resume-actions reveal">
+        <button class="btn btn-primary" id="viewResumeBtn">
+          <i class="fa-solid fa-eye"></i> View Resume
+        </button>
+        <a href="assets/resume.pdf" download="Raj_Prajapati_Resume.pdf" class="btn btn-outline">
+          <i class="fa-solid fa-download"></i> Download Resume
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT SECTION ============ -->
+  <section class="section" id="contact">
+    <div class="container">
+      <p class="section-eyebrow reveal">07 — Contact</p>
+      <h2 class="section-title reveal">Let's build something together</h2>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <p>
+            Have a role, project, or idea in mind? I'm always open to discussing
+            backend, AI, and full-stack opportunities.
+          </p>
+          <a href="mailto:rajprajapati9625081@gmail.com" class="contact-item">
+            <i class="fa-solid fa-envelope"></i> rajprajapati9625081@gmail.com
+          </a>
+          <a href="tel:+919625081025" class="contact-item">
+            <i class="fa-solid fa-phone"></i> +91-9625081025
+          </a>
+          <span class="contact-item">
+            <i class="fa-solid fa-location-dot"></i> Sitarganj, Uttarakhand, India
+          </span>
+          <div class="social-row">
+            <a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+          </div>
+        </div>
+
+        <form class="contact-form glass reveal" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name">
+            <span class="error-msg" id="nameError"></span>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com">
+            <span class="error-msg" id="emailError"></span>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="What's this about?">
+            <span class="error-msg" id="subjectError"></span>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project…"></textarea>
+            <span class="error-msg" id="messageError"></span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">
+            <i class="fa-solid fa-paper-plane"></i> Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer-content">
+    <span class="logo-mark small">RP</span>
+    <p>&copy; <span id="year"></span> Raj Prajapati. Built with HTML, CSS &amp; JavaScript.</p>
+  </div>
+</footer>
+
+<!-- ============ RESUME MODAL ============ -->
+<div class="modal" id="resumeModal" aria-hidden="true">
+  <div class="modal-backdrop" id="modalBackdrop"></div>
+  <div class="modal-content">
+    <button class="modal-close" id="modalClose" aria-label="Close resume preview">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+    <iframe src="assets/resume.pdf" title="Raj Prajapati Resume" class="resume-frame"></iframe>
+  </div>
+</div>
+
+<!-- ============ TOAST ============ -->
+<div class="toast" id="toast"></div>
+
+<!-- ============ SCROLL TO TOP ============ -->
+<button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+  <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<script src="js/script.js"></script>
+</body>
+</html>
