@@ -306,7 +306,7 @@ document.addEventListener('DOMContentLoaded', () => {
   /* ---------- 9. EXPERIENCE TIMELINE ---------- */
   const experienceData = [
     {
-      date: 'June 2026 – Present',
+      date: 'June 2026 — August 2026',
       role: 'Scientific Research Intern',
       org: 'Technology Business Incubator (TBI), Graphic Era Hill University, Haldwani',
       points: [
